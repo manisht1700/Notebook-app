@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1093609821430",
+    "project_id": "todolist-19f2a",
+    "storage_bucket": "todolist-19f2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093609821430:android:48641528108455c74a88d7",
+        "android_client_info": {
+          "package_name": "com.example.notebook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI_6_1ERjbV0I07suMEJh6dDJaYQ8yIcI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
